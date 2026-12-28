@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+.pytest_cache/
+.env
+reports/*.html
+allure-results/
+allure-report/
+screenshots/*.png
+logs/*.log
